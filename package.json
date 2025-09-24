@@ -1,0 +1,22 @@
+{
+  "name": "ai-ml-service",
+  "version": "1.0.0",
+  "description": "AI/ML service for predictive analytics and insights",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node -r dotenv/config src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "mongoose": "^7.5.0",
+    "natural": "^6.5.0",
+    "node-fetch": "^3.3.2",
+    "pino": "^8.15.0",
+    "pino-http": "^8.4.0",
+    "sentiment": "^5.0.2"
+  }
+}
